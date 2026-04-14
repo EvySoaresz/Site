@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Walking Dead - Galeria de Fotos</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* Mesmo CSS + Galeria */
+        .gallery { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 1rem; 
+            padding: 2rem; 
+        }
+        .gallery img { 
+            width: 100%; 
+            height: 250px; 
+            object-fit: cover; 
+            border-radius: 15px; 
+            transition: transform 0.3s; 
+            cursor: pointer;
+        }
+        .gallery img:hover { transform: scale(1.05); }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🧟‍♂️ THE WALKING DEAD</div>
+            <img src="https://uniube.br/img/landing/logo_azul.svg" alt="Uniube" class="uniube-logo">
+        </nav>
+        <ul class="nav-links">
+            <li><a href="index.html">🏠 Início</a></li>
+            <li><a href="sinopse.html">📖 Sinopse</a></li>
+            <li><a href="personagens.html">👥 Personagens</a></li>
+            <li><a href="temporadas.html">📺 Temporadas</a></li>
+            <li><a href="episodios.html">🎬 Episódios</a></li>
+            <li><a href="links.html">🔗 Links</a></li>
+            <li><a href="fotos.html">🖼️ Fotos</a></li>
+            <li><a href="contato.html">📧 Contato</a></li>
+        </ul>
+    </header>
+    <main>
+        <section style="text-align: center; padding: 4rem 2rem;">
+            <h1 style="font-size: 3rem; color: #ff4444;">🖼️ Galeria The Walking Dead</h1>
+        </section>
+        
+        <div class="gallery">
+            <img src="..\imagens\Rick.jpg" alt="Rick Grimes" onclick="openModal(this.src)">
+            <img src="..\imagens\Daryl.jpg" alt="Daryl Dixon" onclick="openModal(this.src)">
+            <img src="..\imagens\michone.jpg" alt="Michonne" onclick="openModal(this.src)">
+            <img src="..\imagens/Negan.jpg" alt="Negan" onclick="openModal(this.src)">
+            <img src="..\imagens\Walkers.jpg" alt="Walkers" onclick="openModal(this.src)">
+            <img src="..\imagens/Alexandria.jpg" alt="Alexandria" onclick="openModal(this.src)">
+        </div>
+    </main>
+    <script>
+        function openModal(src) {
+            window.open(src, '_blank', 'width=800,height=600');
+        }
+    </script>
+    <footer>
+        <p><strong>Desenvolvido por: Evellyn Alexsandra Soares da Silva</strong> | <strong>RA: 5171716</strong></p>
+        <p>Universidade do Uberaba - Uniube</p>
+    </footer>
+</body>
+</html>
